@@ -51,8 +51,8 @@ BS Software Engineering student at NUST, Islamabad
 ║ AI / ML Engineering          ║
 ╚══════════════════════════════╝
 ```
-RAG architectures · LLM orchestration
-semantic search · vector retrieval
+RAG architectures · LLM orchestration ·
+semantic search · vector retrieval ·
 (ChromaDB, Pinecone) · prompt engineering
 
 </td>
@@ -63,8 +63,8 @@ semantic search · vector retrieval
 ║ LLMOps & Observability       ║
 ╚══════════════════════════════╝
 ```
-OpenTelemetry · Arize Phoenix
-distributed tracing · token/cost tracking
+OpenTelemetry · Arize Phoenix ·
+distributed tracing · token/cost tracking ·
 prompt drift detection · failover pipelines
 
 </td>
@@ -77,8 +77,8 @@ prompt drift detection · failover pipelines
 ║ Backend & Systems Eng.       ║
 ╚══════════════════════════════╝
 ```
-FastAPI · NestJS · deterministic system
-design around non-deterministic LLM
+FastAPI · NestJS · deterministic system ·
+design around non-deterministic LLM ·
 behavior · CI/CD · Docker
 
 </td>
@@ -89,7 +89,7 @@ behavior · CI/CD · Docker
 ║ Full-Stack Development       ║
 ╚══════════════════════════════╝
 ```
-Next.js · TypeScript · Streamlit
+Next.js · TypeScript · Streamlit ·
 SQLAlchemy · MongoDB Atlas
 
 </td>
@@ -102,8 +102,8 @@ SQLAlchemy · MongoDB Atlas
 ║ Deep Learning & CV           ║
 ╚══════════════════════════════╝
 ```
-PyTorch · CNNs · model benchmarking
-(ResNet vs. custom architectures)
+PyTorch · CNNs · model benchmarking ·
+(ResNet vs. custom architectures) ·
 data augmentation · training pipelines
 
 </td>
@@ -114,8 +114,8 @@ data augmentation · training pipelines
 ║ Applied Research             ║
 ╚══════════════════════════════╝
 ```
-Remote sensing for wildfire prediction
-satellite data preprocessing
+Remote sensing for wildfire prediction ·
+satellite data preprocessing ·
 (Google Earth Engine) · datacube validation
 
 </td>
