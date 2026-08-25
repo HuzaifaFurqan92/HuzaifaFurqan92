@@ -66,11 +66,11 @@ BS Software Engineering student at NUST, Islamabad
 
 ### PROJECTS
 
-**[PropertAI](https://github.com/HuzaifaFurqan92/PropertAI)** — property-listing RAG engine with reranking, semantic caching, SSE streaming, and an LLM failover pipeline. *Built — deploying soon.*
+**[PropertAI](https://github.com/HuzaifaFurqan92/PropertAI)** — property-listing RAG engine with reranking, semantic caching, SSE streaming, and an LLM failover pipeline. 
 
-**[Chatbot-Framework](https://github.com/HuzaifaFurqan92/Chatbot-Framework)** — advanced multi-tenant chatbot framework built on the PropertAI architecture, with a Next.js GUI, NestJS backend, domain fine-tuning via Ollama, and lazy LLM initialization for cost/latency optimization. *Built — deploying soon.*
+**[Chatbot-Framework](https://github.com/HuzaifaFurqan92/Chatbot-Framework)** — advanced multi-tenant chatbot framework built on the PropertAI architecture, with a Next.js GUI, NestJS backend, domain fine-tuning via Ollama, and lazy LLM initialization for cost/latency optimization. 
 
-**[Memra](https://github.com/HuzaifaFurqan92/Memra)** — stateful behavioral memory engine for LLMs; staged ingestion, deterministic confidence-based trait merging, and dynamic prompt guardrails. *Built — deploying soon.*
+**[Memra](https://github.com/HuzaifaFurqan92/Memra)** — stateful behavioral memory engine for LLMs; staged ingestion, deterministic confidence-based trait merging, and dynamic prompt guardrails. 
 
 **[PageIndex vs Vector RAG](https://github.com/HuzaifaFurqan92/PageIndex-Vs-Vector-RAG)** — benchmarking 4 retrieval strategies (vector RAG, hybrid tree+vector, 2 PageIndex variants) on latency, quality, and cost across corpus sizes from 4 to 1,000 docs.
 
