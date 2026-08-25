@@ -14,7 +14,7 @@
 ╚═╝      ╚═════╝ ╚═╝  ╚═╝ ╚══▀▀═╝ ╚═╝  ╚═╝╚═╝  ╚═══╝
 ```
 
-AI ENGINEER | RAG & LLMOPS SYSTEMS | ISLAMABAD, PAKISTAN
+AI ENGINEER | AI SYSTEMS ENGINEER | ISLAMABAD, PAKISTAN
 
 [LinkedIn](https://www.linkedin.com/in/huzaifa-furqan-a374a9346/) · [Email](mailto:hfurqan.bese24seecs@seecs.edu.pk)
 
@@ -36,47 +36,60 @@ BS Software Engineering student at NUST, Islamabad
 └──────────────────────────────────────────┘
 ```
 
-### FOCUS AREAS
+### WHAT I WORK ON
 
 ```
-╔══════════════════════════════╗
-║ RAG Architectures            ║
-╚══════════════════════════════╝
+╔══════════════════════════════════╗
+║ AI / ML Engineering              ║
+╚══════════════════════════════════╝
+RAG architectures · LLM orchestration · semantic search
+vector retrieval (ChromaDB, Pinecone) · prompt engineering
 
-╔══════════════════════════════╗
-║ Semantic Search & Retrieval  ║
-╚══════════════════════════════╝
+╔══════════════════════════════════╗
+║ LLMOps & Observability            ║
+╚══════════════════════════════════╝
+OpenTelemetry · Arize Phoenix · distributed tracing
+token/cost tracking · prompt drift detection · failover pipelines
 
-╔══════════════════════════════╗
-║ LLMOps & Observability       ║
-╚══════════════════════════════╝
+╔══════════════════════════════════╗
+║ Backend & Systems Engineering     ║
+╚══════════════════════════════════╝
+FastAPI · NestJS · deterministic system design around
+non-deterministic LLM behavior · CI/CD (GitHub Actions) · Docker
 
-╔══════════════════════════════╗
-║ Vector Databases              ║
-╚══════════════════════════════╝
+╔══════════════════════════════════╗
+║ Full-Stack Development            ║
+╚══════════════════════════════════╝
+Next.js · TypeScript · Streamlit · SQLAlchemy · MongoDB Atlas
 
-╔══════════════════════════════╗
-║ Backend / API Systems         ║
-╚══════════════════════════════╝
+╔══════════════════════════════════╗
+║ Deep Learning & Computer Vision   ║
+╚══════════════════════════════════╝
+PyTorch · CNNs · model benchmarking (ResNet vs. custom architectures)
+data augmentation · training pipeline design
 
-╔══════════════════════════════╗
-║ Prompt Engineering            ║
-╚══════════════════════════════╝
+╔══════════════════════════════════╗
+║ Applied Research                  ║
+╚══════════════════════════════════╝
+Remote sensing for wildfire prediction · satellite data
+preprocessing (Google Earth Engine) · datacube validation
 ```
 
 ### PROJECTS
 
-**[PropertAI](https://github.com/HuzaifaFurqan92/PropertAI)** — property-listing RAG engine with reranking, semantic caching, SSE streaming, and an LLM failover pipeline. 
+**[PropertAI](https://github.com/HuzaifaFurqan92/PropertAI)** — property-listing RAG engine with reranking, semantic caching, SSE streaming, and an LLM failover pipeline.
 
-**[Chatbot-Framework](https://github.com/HuzaifaFurqan92/Chatbot-Framework)** — advanced multi-tenant chatbot framework built on the PropertAI architecture, with a Next.js GUI, NestJS backend, domain fine-tuning via Ollama, and lazy LLM initialization for cost/latency optimization. 
+**[Chatbot-Framework](https://github.com/HuzaifaFurqan92/Chatbot-Framework)** — advanced multi-tenant chatbot framework built on the PropertAI architecture, with a Next.js GUI, NestJS backend, domain fine-tuning via Ollama, and lazy LLM initialization for cost/latency optimization.
 
-**[Memra](https://github.com/HuzaifaFurqan92/Memra)** — stateful behavioral memory engine for LLMs; staged ingestion, deterministic confidence-based trait merging, and dynamic prompt guardrails. 
+**[Memra](https://github.com/HuzaifaFurqan92/Memra)** — stateful behavioral memory engine for LLMs; staged ingestion, deterministic confidence-based trait merging, and dynamic prompt guardrails.
 
 **[PageIndex vs Vector RAG](https://github.com/HuzaifaFurqan92/PageIndex-Vs-Vector-RAG)** — benchmarking 4 retrieval strategies (vector RAG, hybrid tree+vector, 2 PageIndex variants) on latency, quality, and cost across corpus sizes from 4 to 1,000 docs.
 
+**[Image Classifier](https://github.com/HuzaifaFurqan92)** — ResNet-18 vs. custom CNN benchmark, with data augmentation, cosine LR scheduling, and early stopping.
+
 ### STACK
 
-`Python` `TypeScript` `Java` · `FastAPI` `NestJS` `Next.js` `LangChain` · `ChromaDB` `Pinecone` `MongoDB Atlas` · `OpenTelemetry` `Arize Phoenix` · `Docker` `GitHub Actions`
+`Python` `TypeScript` `Java` · `FastAPI` `NestJS` `Next.js` `LangChain` `Streamlit` · `ChromaDB` `Pinecone` `MongoDB Atlas` `SQLAlchemy` · `PyTorch` `HuggingFace` · `OpenTelemetry` `Arize Phoenix` · `Docker` `GitHub Actions`
 
 ### COLLABORATION
 
