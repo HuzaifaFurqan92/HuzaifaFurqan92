@@ -60,6 +60,32 @@ semantic search · vector retrieval ·
 
 ```
 ╔══════════════════════════════╗
+║ LLM Evaluation & Red-Teaming ║
+╚══════════════════════════════╝
+```
+LLM-as-judge design · root-cause failure
+diagnosis · adversarial testing (prompt
+injection, jailbreaks) · judge calibration
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+```
+╔══════════════════════════════╗
+║ Multi-Agent Orchestration    ║
+╚══════════════════════════════╝
+```
+LangGraph · stateful agent graphs ·
+conditional routing · agent-to-agent
+handoff design
+
+</td>
+<td width="50%" valign="top">
+
+```
+╔══════════════════════════════╗
 ║ LLMOps & Observability       ║
 ╚══════════════════════════════╝
 ```
@@ -77,8 +103,8 @@ prompt drift detection · failover pipelines
 ║ Backend & Systems Eng.       ║
 ╚══════════════════════════════╝
 ```
-FastAPI · NestJS · deterministic system ·
-design around non-deterministic LLM ·
+FastAPI · NestJS · deterministic system
+design around non-deterministic LLM
 behavior · CI/CD · Docker
 
 </td>
@@ -126,6 +152,8 @@ satellite data preprocessing ·
 
 ## PROJECTS
 
+**[SentinelRAG](https://github.com/HuzaifaFurqan92/Sentinel-RAG)** — autonomous evaluation and red-teaming platform for RAG chatbots; generates its own test suites and adversarial attacks from a knowledge base, judges responses for retrieval/generation/safety failures, and produces root-cause diagnoses. Orchestrated end-to-end via LangGraph with conditional routing. *(in active development)*
+
 **[PropertAI](https://github.com/HuzaifaFurqan92/PropertAI)** — property-listing RAG engine with reranking, semantic caching, SSE streaming, and an LLM failover pipeline.
 
 **[Chatbot-Framework](https://github.com/HuzaifaFurqan92/Chatbot-Framework)** — advanced multi-tenant chatbot framework built on the PropertAI architecture, with a Next.js GUI, NestJS backend, domain fine-tuning via Ollama, and lazy LLM initialization for cost/latency optimization.
@@ -140,7 +168,7 @@ satellite data preprocessing ·
 
 ## STACK
 
-`Python` `TypeScript` `Java` · `FastAPI` `NestJS` `Next.js` `LangChain` `Streamlit` · `ChromaDB` `Pinecone` `MongoDB Atlas` `SQLAlchemy` · `PyTorch` `HuggingFace` · `OpenTelemetry` `Arize Phoenix` · `Docker` `GitHub Actions`
+`Python` `TypeScript` `Java` · `FastAPI` `NestJS` `Next.js` `LangChain` `LangGraph` `Streamlit` · `ChromaDB` `Pinecone` `MongoDB Atlas` `SQLAlchemy` · `PyTorch` `HuggingFace` · `OpenTelemetry` `Arize Phoenix` · `Docker` `GitHub Actions`
 
 ---
 
